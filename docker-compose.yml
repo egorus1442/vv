@@ -1,0 +1,12 @@
+services:
+  vv-basket-bot:
+    build: .
+    container_name: vv-basket-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - vv_basket_data:/data
+
+volumes:
+  vv_basket_data:
